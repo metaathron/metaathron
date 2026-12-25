@@ -6,8 +6,8 @@ import urllib.request
 OWNER = os.environ["OWNER"]
 # (topic, section title); a repo lands in the first matching section
 SECTIONS = [
-    ("home-assistant", "Home Assistant"),
-    ("tabby", "Tabby"),
+    ("home-assistant", "Home Assistant integrations"),
+    ("tabby", "Tabby plugins"),
 ]
 HIDDEN_TOPICS = {"personal"}
 
