@@ -1,7 +1,7 @@
 # Repositories
 
 <!-- REPOS:START -->
-## Home Assistant
+## Home Assistant integrations
 
 - [ha-bitfield](https://github.com/metaathron/ha-bitfield) - Home Assistant integration for splitting bitfields into individual entities
 - [ha-dnsdist](https://github.com/metaathron/ha-dnsdist) - Home Assistant integration for dnsdist
@@ -13,7 +13,7 @@
 - [ha-watchtower](https://github.com/metaathron/ha-watchtower) - Home Assistant integration for Watchtower
 - [ha-wgeasy](https://github.com/metaathron/ha-wgeasy) - Home Assistant integration for WG Easy
 
-## Tabby
+## Tabby plugins
 
 - [tabby-ssh-dropupload](https://github.com/metaathron/tabby-ssh-dropupload) - Tabby plugin for drag and drop upload to ssh session
 <!-- REPOS:END -->
