@@ -3,15 +3,15 @@
 <!-- REPOS:START -->
 ## Home Assistant integrations
 
-- [ha-bitfield](https://github.com/metaathron/ha-bitfield) - Home Assistant integration for splitting bitfields into individual entities
-- [ha-dnsdist](https://github.com/metaathron/ha-dnsdist) - Home Assistant integration for dnsdist
-- [ha-globalping](https://github.com/metaathron/ha-globalping) - Home Assistant integration that uses Globalping to check ping, HTTP and HTTPS from different countries
-- [ha-localtuya-buttons](https://github.com/metaathron/ha-localtuya-buttons) - Home Assistant integration exposing presses of LocalTuya buttons as individual entities.
-- [ha-npmplus](https://github.com/metaathron/ha-npmplus) - Home Assistant integration for NPMplus
-- [ha-speedtest-tracker](https://github.com/metaathron/ha-speedtest-tracker) - Home Assistant integration for speedtest-tracker
-- [ha-spoolman-active](https://github.com/metaathron/ha-spoolman-active) - Home Assistant integration which extends capabilities of original spoolman integration by Disane87
-- [ha-watchtower](https://github.com/metaathron/ha-watchtower) - Home Assistant integration for Watchtower
-- [ha-wgeasy](https://github.com/metaathron/ha-wgeasy) - Home Assistant integration for WG Easy
+- [ha-bitfield](https://github.com/metaathron/ha-bitfield) - Home Assistant integration that splits an integer sensor into named binary sensors, one per bit
+- [ha-dnsdist](https://github.com/metaathron/ha-dnsdist) - Home Assistant integration for dnsdist: server statistics, cache and upstream DNS server health
+- [ha-globalping](https://github.com/metaathron/ha-globalping) - Home Assistant integration for Globalping: ping and HTTP(S) tests of your services from other countries
+- [ha-localtuya-buttons](https://github.com/metaathron/ha-localtuya-buttons) - Home Assistant integration that turns LocalTuya scene switches and buttons into event entities
+- [ha-npmplus](https://github.com/metaathron/ha-npmplus) - Home Assistant integration for NPMplus: control proxy hosts and streams, monitor certificates
+- [ha-speedtest-tracker](https://github.com/metaathron/ha-speedtest-tracker) - Home Assistant integration for Speedtest Tracker: results, statistics and on-demand tests
+- [ha-spoolman-active](https://github.com/metaathron/ha-spoolman-active) - Home Assistant integration to set the active Spoolman spool on Moonraker printers, with QR codes
+- [ha-watchtower](https://github.com/metaathron/ha-watchtower) - Home Assistant integration for Watchtower: container update status, checks and one-click updates
+- [ha-wgeasy](https://github.com/metaathron/ha-wgeasy) - Home Assistant integration for WireGuard Easy (wg-easy): peer status, traffic and on/off switches
 
 ## Tabby plugins
 
