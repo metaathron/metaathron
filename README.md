@@ -3,6 +3,7 @@
 <!-- REPOS:START -->
 ## Home Assistant integrations
 
+- [ha-authelia-manager](https://github.com/metaathron/ha-authelia-manager) - Home Assistant integration for Authelia: show, add and lift bans of IP addresses and users, enable and disable users
 - [ha-bitfield](https://github.com/metaathron/ha-bitfield) - Home Assistant integration that splits an integer sensor into named binary sensors, one per bit
 - [ha-dnsdist](https://github.com/metaathron/ha-dnsdist) - Home Assistant integration for dnsdist: server statistics, cache and upstream DNS server health
 - [ha-globalping](https://github.com/metaathron/ha-globalping) - Home Assistant integration for Globalping: ping and HTTP(S) tests of your services from other countries
